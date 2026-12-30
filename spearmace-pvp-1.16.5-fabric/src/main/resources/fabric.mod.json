@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "spearmace",
+  "version": "${version}",
+  "name": "Spear-Mace & Wind Charge PvP",
+  "description": "Adds Spear-Mace, Wind Charge, Breeze Rod, Heavy Core and PvP mechanics for Minecraft 1.16.5.",
+  "authors": [
+    "Custom Build"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.spearmace.SpearMaceMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  }
+}

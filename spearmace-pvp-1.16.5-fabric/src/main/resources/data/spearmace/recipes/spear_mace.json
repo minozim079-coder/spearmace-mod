@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  C",
+    " R ",
+    "N  "
+  ],
+  "key": {
+    "C": { "item": "spearmace:heavy_core" },
+    "R": { "item": "spearmace:breeze_rod" },
+    "N": { "item": "minecraft:netherite_ingot" }
+  },
+  "result": {
+    "item": "spearmace:spear_mace",
+    "count": 1
+  }
+}
